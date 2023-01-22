@@ -73,17 +73,18 @@ app()->make(BulkInsert::class)
 
 # Benchmarks
 
-### Environment
+## Environment
 
 PHP: 8.1.14
+
 MySQL: 8.0.28
 
-### Without callbacks (equals without select)
+## Without callbacks (equals without select)
 
-#### Task
+### Task
 100 models + 100 times + chunk(100) + insert only (without select)
 
-#### Code
+### Code
 
 You can see the feature which generates entities [here](https://github.com/lapaliv/laravel-bulk-upsert/blob/master/tests/app/Features/GenerateEntityCollectionTestFeature.php)
 
@@ -126,7 +127,7 @@ echo 'min = ' . round(collect($numberOfQueries)->min(), 4) . PHP_EOL;
 echo 'max = ' . round(collect($numberOfQueries)->max(), 4) . PHP_EOL;
 ```
 
-#### Output
+### Output
 ```
 median = 0.0239
 avg = 0.0251
@@ -139,12 +140,12 @@ min = 1
 max = 1
 ```
 
-### With callback (equals with select)
+## With callback (equals with select)
 
-#### Task
+### Task
 100 models + 100 times + chunk(100) + select
 
-#### Code
+### Code
 ```php
 /** @var GenerateEntityCollectionTestFeature $feature */
 $feature = $this->app->make(GenerateEntityCollectionTestFeature::class);
@@ -184,7 +185,7 @@ echo 'min = ' . round(collect($numberOfQueries)->min(), 4) . PHP_EOL;
 echo 'max = ' . round(collect($numberOfQueries)->max(), 4) . PHP_EOL;
 ```
 
-#### Output
+### Output
 ```
 time:
 median = 0.0348
