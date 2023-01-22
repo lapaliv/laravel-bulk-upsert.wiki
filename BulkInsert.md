@@ -73,6 +73,11 @@ app()->make(BulkInsert::class)
 
 # Benchmarks
 
+### Environment
+
+PHP: 8.1.14
+MySQL: 8.0.28
+
 ### Without callbacks (equals without select)
 
 #### Task
