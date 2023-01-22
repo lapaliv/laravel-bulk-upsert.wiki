@@ -6,6 +6,7 @@ You can see the public API in the [BulkUpdateContract](https://github.com/lapali
 ## Environment
 
 PHP: 8.1.14
+
 MySQL: 8.0.28
 
 ## Base test
